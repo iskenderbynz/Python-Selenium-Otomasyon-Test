@@ -1,0 +1,28 @@
+@scenario: invalid_login_username
+user-name alanına "" yazılır
+password alanına "" yazılır
+login-button id li butona tıklanır
+
+
+@scenario: invalid_login_pass
+user-name alanına "standard_user" yazılır
+password alanına "" yazılır
+login-button id li butona tıklanır
+
+
+@scenario: locked_user
+user-name alanına "locked_out_user" yazılır
+password alanına "secret_sauce" yazılır
+login-button id li butona tıklanır
+
+
+@scenario: valid_login
+user-name alanına "standard_user" yazılır
+password alanına "secret_sauce" yazılır
+login-button id li butona tıklanır
+
+
+@scenario: product_count
+user-name alanına "standard_user" yazılır
+password alanına "secret_sauce" yazılır
+login-button id li butona tıklanır
